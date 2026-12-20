@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VIVIO — пространство для экспозиционной терапии и релаксации в виртуальной реальности.">
+<title>VIVIO — пространство для восстановления</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+ <div class="container header-content">
+  <a href="#" class="logo"><img src="images/logo.png" alt="VIVIO"></a>
+  <nav class="navigation">
+   <a href="#therapy">О приложении</a><a href="#directions">Терапия</a><a href="#process">Как работает</a>
+  </nav>
+  <button type="button" class="button header-button" data-open-modal>Оставить заявку</button>
+ </div>
+</header>
+<main>
+ <section class="hero" id="about">
+  <div class="container hero-content">
+   <div class="hero-text">
+    <h1>Пространство,<br>где можно<br><span>восстановиться</span></h1>
+    <p>VIVIO объединяет экспозиционную терапию и практики релаксации в виртуальной среде — с поддержкой специалиста на каждом этапе</p>
+    <button type="button" class="button" data-open-modal>Оставить заявку</button>
+   </div>
+   <div class="hero-image"><img src="images/preview.png" alt="Виртуальное пространство VIVIO"></div>
+  </div>
+ </section>
+ <section class="advantages" id="therapy">
+  <div class="container">
+   <div class="section-heading">
+    <h2>VR в <span>психотерапии</span></h2>
+    <p>Инструменты виртуальной реальности становятся частью терапевтического процесса, помогая создавать управляемые сценарии и пространство для восстановления</p>
+   </div>
+   <div class="advantages-grid">
+    <article class="advantage-card"><div class="advantage-icon"><img src="images/control.png" alt=""></div><h3 class="blue">Контроль</h3><p>Виртуальное пространство настраивается под цели сессии, специалист может изменять интенсивность и останавливать процесс</p></article>
+    <article class="advantage-card"><div class="advantage-icon"><img src="images/gradation.png" alt=""></div><h3 class="purple">Постепенность</h3><p>Экспозиция выстраивается поэтапно — с возможностью регулировать сложность и двигаться в комфортном темпе</p></article>
+    <article class="advantage-card"><div class="advantage-icon"><img src="images/recovery.png" alt=""></div><h3 class="violet">Восстановление</h3><p>Спокойные локации, атмосферные звуки помогают восстановить эмоциональный фон и уделить время расслаблению</p></article>
+   </div>
+  </div>
+ </section>
+ <section class="directions" id="directions">
+  <div class="container">
+   <div class="section-heading"><h2>Два <span>направления</span></h2><p>Выберите сценарий в соответствии с задачами терапии. Все сессии проходят с участием специалиста.</p></div>
+   <div class="directions-grid">
+    <article class="direction-card"><img src="images/relaxation.png" alt="Релаксационные сценарии"><div class="direction-info"><h3>Релаксационные сценарии</h3><p>Погрузитесь в спокойные виртуальные локации, чтобы замедлиться, восстановить ресурс и практиковать расслабление</p></div></article>
+    <article class="direction-card"><img src="images/exposition.png" alt="Экспозиционные сценарии"><div class="direction-info"><h3>Экспозиционные сценарии</h3><p>Управляемые ситуации для последовательной работы с тревогой — с настройкой сложности и возможностью паузы</p></div></article>
+   </div>
+  </div>
+ </section>
+ <section class="process" id="process">
+  <div class="container">
+   <div class="section-heading"><h2>Как проходит <span>VR-сессия</span></h2><p>Понятный процесс, в котором специалист сохраняет контроль, а пользователь — возможность выбирать свой темп.</p></div>
+   <div class="process-grid">
+    <article class="process-card"><div class="process-number">01</div><h3>Обсуждение</h3><p>Специалист определяет цель, знакомит с форматом и согласует план сессии.</p></article>
+    <article class="process-card"><div class="process-number">02</div><h3>Подготовка</h3><p>Выбирается сцена и настраиваются параметры под задачи терапии.</p></article>
+    <article class="process-card"><div class="process-number">03</div><h3>Погружение</h3><p>Сценарий проходит постепенно. Терапевт следит за состоянием и меняет нагрузку.</p></article>
+    <article class="process-card"><div class="process-number">04</div><h3>Завершение</h3><p>Пользователь возвращается из VR, обсуждает ощущения и итоги.</p></article>
+   </div>
+  </div>
+ </section>
+ <section class="support" id="support">
+  <div class="container">
+   <div class="section-heading"><h2><span>Поддержка</span></h2><p>Проект реализован при поддержке Фонда содействия инновациям в рамках программы «Студенческий стартап» мероприятия «Платформа университетского технологического предпринимательства» федерального проекта «Технологии»</p></div>
+   <div class="support-logos"><img src="images/fond.png" alt="Фонд содействия инновациям"><img src="images/platform.png" alt="Платформа университетского технологического предпринимательства"></div>
+  </div>
+ </section>
+</main>
+
+<div class="modal" id="contact-modal" aria-hidden="true">
+ <div class="modal-backdrop" data-close-modal></div>
+ <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <button type="button" class="modal-close" data-close-modal aria-label="Закрыть окно">&times;</button>
+  <div class="modal-heading">
+   <h2 id="modal-title">Оставить <span>заявку</span></h2>
+   <p>Хотите узнать больше о VIVIO? Оставьте свои контактные данные.</p>
+  </div>
+  <form class="contact-form" id="contact-form">
+   <input type="hidden" name="to_email" value="kseniaoderova1102@gmail.com">
+   <input type="text" name="from_name" placeholder="Ваше имя" autocomplete="name" required>
+   <input type="email" name="reply_to" placeholder="Электронная почта" autocomplete="email" required>
+   <textarea name="message" placeholder="Ваш вопрос (необязательно)"></textarea>
+   <button type="submit" class="button">Отправить заявку</button>
+   <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</div>
+<footer class="footer"><p>© 2026 ВИВИО</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
